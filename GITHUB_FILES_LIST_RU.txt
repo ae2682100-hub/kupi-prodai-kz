@@ -1,0 +1,29 @@
+КУПИ-ПРОДАЙ — КАЗАХСТАН v2.5.7
+СПИСОК ФАЙЛОВ ПРОЕКТА
+
+Переносить в репозиторий с сохранением структуры папок. ZIP в список файлов проекта не входит.
+
+Корень:
+DEPLOY_NETLIFY_RU.txt
+GITHUB_FILES_LIST_RU.txt
+GITHUB_UPLOAD_RU.txt
+PHONE_SETUP_RU.txt
+PROJECT_MAP_RU.txt
+README_RU.txt
+netlify.toml
+package.json
+
+Папка apps_script:
+Admin.gs, Ads.gs, Code.gs, Database.gs, IssuesPayments.gs, appsscript.json
+
+Папка docs:
+AUDIT_RU.txt
+
+Папка netlify/functions:
+api.js, issue-ads.js
+
+Папка scripts:
+build-check.js
+
+Папка site:
+ad-form.html, admin.html, free-issue.html, home.html, index.html, search-issue.html, manifest.webmanifest, sw.js, icon-app.svg, icon-admin.svg, icon-192.png, icon-512.png, admin-icon-192.png, site-qr.png
