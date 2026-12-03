@@ -1,0 +1,12 @@
+{
+  "name": "kupi-prodai-kazakhstan",
+  "version": "2.5.7",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "prebuild": "python3 -m zipfile -e project-v2.5.7-files.zip .",
+    "build": "node scripts/build-check.js"
+  }
+}
